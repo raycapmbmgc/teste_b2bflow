@@ -58,9 +58,10 @@ def main():
             f"Erro geral: {error}"
         )
 
-        print(
-            "Erro ao executar aplicação."
-        )
+        import traceback
+
+        print("Erro ao executar aplicação:")
+        traceback.print_exc()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,16 @@
+2026-06-20 19:00:30,714 - INFO - Iniciando aplicação
+2026-06-20 19:00:32,048 - INFO - HTTP Request: GET https://gdhaifvembhiydcexvug.supabase.co/rest/v1/rest/v1/contatos?select=%2A&limit=3 "HTTP/2 404 Not Found"
+2026-06-20 19:00:32,052 - CRITICAL - Erro geral: {'message': 'Invalid path specified in request URL', 'code': 'PGRST125', 'hint': None, 'details': None}
+2026-06-20 19:04:12,497 - INFO - Iniciando aplicação
+2026-06-20 19:04:13,508 - INFO - HTTP Request: GET https://gdhaifvembhiydcexvug.supabase.co/rest/v1/rest/v1/contatos?select=%2A&limit=3 "HTTP/2 404 Not Found"
+2026-06-20 19:04:13,511 - CRITICAL - Erro geral: {'message': 'Invalid path specified in request URL', 'code': 'PGRST125', 'hint': None, 'details': None}
+2026-06-20 19:09:41,718 - INFO - Iniciando aplicação
+2026-06-20 19:09:42,827 - INFO - HTTP Request: GET https://gdhaifvembhiydcexvug.supabase.co/rest/v1/rest/v1/contatos?select=%2A&limit=3 "HTTP/2 404 Not Found"
+2026-06-20 19:09:42,835 - CRITICAL - Erro geral: {'message': 'Invalid path specified in request URL', 'code': 'PGRST125', 'hint': None, 'details': None}
+2026-06-20 19:15:26,552 - INFO - Iniciando aplicação
+2026-06-20 19:15:27,125 - CRITICAL - Erro geral: [Errno 11001] getaddrinfo failed
+2026-06-20 19:18:31,422 - INFO - Iniciando aplicação
+2026-06-20 19:18:33,301 - INFO - HTTP Request: GET https://gdhaifvembhiydcexvug.supabase.co/rest/v1/contatos?select=%2A&limit=3 "HTTP/2 200 OK"
+2026-06-20 19:18:33,788 - INFO - Mensagem enviada para João
+2026-06-20 19:18:34,173 - INFO - Mensagem enviada para Maria
+2026-06-20 19:18:34,553 - INFO - Mensagem enviada para Pedro
